@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine’s Day Isha ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="bgMusic" preload="auto" loop playsinline>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- S1 -->
+<div class="screen" id="s1">
+  <h1>Happy Valentine’s Day ❤️</h1>
+  <h2>Isha 🌹</h2>
+  <p>This isn’t a website…<br>it’s my heart, unfolding slowly.</p>
+  <button onclick="start()">Open My Heart 💌</button>
+</div>
+
+<!-- S2 -->
+<div class="screen hidden" id="s2">
+  <p class="msg">Why are you so cute? 🥹💗</p>
+  <button onclick="go(2)">I know 😏</button>
+</div>
+
+<!-- S3 -->
+<div class="screen hidden" id="s3">
+  <p class="msg">And honestly… why are you so pretty? ✨</p>
+  <button onclick="go(3)">Stop it 🙈</button>
+</div>
+
+<!-- S4 -->
+<div class="screen hidden" id="s4">
+  <p class="msg">
+    Do you know what I admire the most about you?<br><br>
+    The way you care.<br>
+    The way you listen.<br>
+    The way you make people feel comfortable just by being yourself.
+  </p>
+  <button onclick="go(4)">That’s sweet 🥺</button>
+</div>
+
+<!-- S5 -->
+<div class="screen hidden" id="s5">
+  <p class="msg">
+    Isha, loving you doesn’t feel heavy.<br>
+    It feels calm. It feels natural.<br><br>
+    With you, I can be quiet, silly, and real.<br>
+    You feel like home in a world that rushes too fast.
+  </p>
+  <button onclick="go(5)">Continue 💗</button>
+</div>
+
+<!-- S6 -->
+<div class="screen hidden" id="s6">
+  <p class="msg">Will you always be mine? 🫶</p>
+  <div class="btn-box">
+    <button class="yesBtn" onclick="go(6)">YES ❤️</button>
+    <button class="noBtn" onclick="softNo(this,'I think you already are 😌')">NO 🙈</button>
+  </div>
+  <p class="softMsg"></p>
+</div>
+
+<!-- S7 -->
+<div class="screen hidden" id="s7">
+  <p class="msg">Will you choose me even on my worst days?</p>
+  <div class="btn-box">
+    <button class="yesBtn" onclick="go(7)">YES 🤍</button>
+    <button class="noBtn" onclick="softNo(this,'Main phir bhi tumhara saath nahi chhodunga 🤍')">NO 🙈</button>
+  </div>
+  <p class="softMsg"></p>
+</div>
+
+<!-- S8 -->
+<div class="screen hidden" id="s8">
+  <p class="msg">
+    Will you hold my hand and come with me on a world tour after marriage? 🌍✈️
+  </p>
+  <div class="btn-box">
+    <button class="yesBtn" onclick="go(8)">YES 🥹</button>
+    <button class="noBtn" onclick="softNo(this,'Hum kahin bhi jaayein, saath hi jaayenge ❤️')">NO 🙈</button>
+  </div>
+  <p class="softMsg"></p>
+</div>
+
+<!-- S9 -->
+<div class="screen hidden" id="s9">
+  <p class="msg">Will you be my ghar ki laxmi? 🌸</p>
+  <div class="btn-box">
+    <button class="yesBtn" onclick="go(9)">YES 💖</button>
+    <button class="noBtn" onclick="softNo(this,'Tum naa nahi keh sakti… tum ab mere saath phas chuki ho 🙈❤️')">NO 🙈</button>
+  </div>
+  <p class="softMsg"></p>
+</div>
+
+<!-- S10 -->
+<div class="screen hidden" id="s10">
+  <p class="msg">
+    I will keep loving you till my last breath.<br>
+    Will you also keep me loving? 🤍
+  </p>
+  <div class="btn-box">
+    <button class="yesBtn" onclick="go(10)">YES 🫶</button>
+    <button class="noBtn" onclick="softNo(this,'Main toh already tumhara hoon 😌')">NO 🙈</button>
+  </div>
+  <p class="softMsg"></p>
+</div>
+
+<!-- S11 -->
+<div class="screen hidden" id="s11">
+  <p class="msg">
+    One last thing before the end…<br>
+    thank you for existing exactly the way you do.
+  </p>
+  <button onclick="go(11)">💗</button>
+</div>
+
+<!-- S12 -->
+<div class="screen hidden" id="s12">
+  <h2>Our Love in Moments 📸</h2>
+  <div class="gallery">
+    <img src="pic1.jpg">
+    <img src="pic2.jpg">
+    <img src="pic3.jpg">
+  </div>
+  <button onclick="go(12)">One last thing 💝</button>
+</div>
+
+<!-- S13 -->
+<div class="screen hidden" id="s13">
+  <h2>Isha…</h2>
+  <p class="msg">Will you be my Valentine — today & always? 💍</p>
+  <div class="btn-box">
+    <button class="yesBtn" onclick="goFinal()">YES 💖</button>
+    <button class="noBtn" onclick="showMultiYes()">NO 🙈</button>
+  </div>
+</div>
+
+<!-- S14 -->
+<div class="screen hidden" id="s14">
+  <h1 class="love">YES 💖</h1>
+  <div class="yesGrid">
+    <button onclick="goFinal()">YES ❤️</button>
+    <button onclick="goFinal()">YES 🥹</button>
+    <button onclick="goFinal()">YES 😌</button>
+    <button onclick="goFinal()">YES 💍</button>
+  </div>
+</div>
+
+<!-- S15 -->
+<div class="screen hidden" id="s15">
+  <h1 class="love">I LOVE YOU ISHA ❤️</h1>
+  <p class="msg">
+    On this Valentine’s Day,<br>
+    I choose you.<br>
+    And I’ll keep choosing you — every single day.
+  </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
